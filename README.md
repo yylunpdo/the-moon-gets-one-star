@@ -10,7 +10,7 @@ A [make.fun](https://make.fun/bounty/u-eager-stork-81-9647-the-moon-gets-one-sta
 
 > One star. The Moon never pays rent, borrows the Sun's light, and still wakes me up glowing at 3 a.m.
 
-100 characters: a rating, a grievance, and the reason the Moon earned its single star — it never pays rent, steals the Sun's light, and still keeps you up at 3 a.m.
+100 characters: a rating, a grievance, and the reason the Moon earned its single star — it never pays rent, steals the Sun's light, and still keeps you up at 3 a.m. Three beats in one line: the unpaid rent, the borrowed light, the 3 a.m. wake-up.
 
 ## Run
 

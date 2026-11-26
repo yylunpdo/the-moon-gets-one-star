@@ -7,6 +7,7 @@ Writes a single one-star review of the Moon (100 characters) to
 import os
 
 ENTRY = (
+    # Three beats, one grievance: unpaid rent, stolen light, 3 a.m. wake-up.
     "One star. The Moon never pays rent, borrows the Sun's light, "
     "and still wakes me up glowing at 3 a.m."
 )
